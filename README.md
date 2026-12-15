@@ -2,6 +2,10 @@
 
 Prayer times, adhkar and tasbih — a Flutter app.
 
+## Screenshots
+
+![Mihrab app screenshots](screenshots/showcase.png)
+
 ## Features
 
 - **Prayer times (المواقيت)** — times from the AlAdhan API with local `adhan` calculation as offline fallback, Egyptian method, GPS + city name, Hijri date and countdown.
