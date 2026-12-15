@@ -19,28 +19,6 @@ Prayer times, adhkar and tasbih — a Flutter app.
 - Prayer-times API: AlAdhan via `http`
 - Location: `geolocator` + `geocoding`
 
-## Setup
-
-```bash
-flutter pub get
-```
-
-Supabase credentials live in `lib/core/config/supabase_config.dart` (`url` and `anonKey`). The app runs as a guest when they are empty.
-
-```bash
-flutter run
-```
-
-## Release build (Android)
-
-```bash
-flutter clean
-flutter pub get
-flutter build apk --release
-```
-
-The APK is created at `build/app/outputs/flutter-apk/app-release.apk`.
-
 ## Project structure
 
 ```text
@@ -51,8 +29,3 @@ lib/
 test/
   widget_test.dart
 ```
-
-## Notes
-
-- The Android display name is `Mihrab | محراب` (`android/app/src/main/AndroidManifest.xml`).
-- The Android application ID is `com.example.mihrab`.
