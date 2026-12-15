@@ -50,7 +50,7 @@ class AboutScreen extends StatelessWidget {
           ),
           const SizedBox(height: 22),
           const Text(
-            'تطبيق مواقيت الصلاة والقبلة والأذكار، بيحسب المواقيت على موقعك '
+            'تطبيق مواقيت الصلاة والأذكار، بيحسب المواقيت على موقعك '
             'ويشتغل من غير إنترنت بعد أول مرة.',
             textAlign: TextAlign.center,
             style: TextStyle(
@@ -61,7 +61,6 @@ class AboutScreen extends StatelessWidget {
           ),
           const SizedBox(height: 26),
           _row('المواقيت', 'Aladhan API + تخزين محلي على الجهاز'),
-          _row('القبلة', 'بوصلة الجهاز + حساب اتجاه الكعبة'),
           _row('الأذكار', '128 باب و316 ذكر'),
           _row('التخزين', 'Hive'),
           _row('إدارة الحالة', 'Cubit'),
