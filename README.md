@@ -12,7 +12,7 @@ Prayer times, adhkar and tasbih — a Flutter app.
 - **Adhkar (الأذكار)** — 128 chapters from Hisn al-Muslim in 6 categories, with search and a repeat counter.
 - **Tasbih (السبحة)** — dhikr picker, targets 33 / 100 / 1000 / ∞, streak tracking.
 - **More (المزيد)** — settings, language, account and about.
-- **Account** — login / register with Supabase Auth (email + password); guest mode works without an account.
+- **Account** — login / register with Supabase Auth (email + password).
 
 ## Tech stack
 
