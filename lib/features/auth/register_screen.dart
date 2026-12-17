@@ -45,6 +45,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
     );
     if (!mounted) return;
     if (result.ok) {
+      if (mounted) setState(() => _loading = false);
       widget.onRegistered();
       return;
     }

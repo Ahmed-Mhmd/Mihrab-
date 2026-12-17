@@ -49,7 +49,9 @@ class AuthService {
     final mail = email.trim();
     if (usesSupabase) {
       try {
-        await _client.auth.signInWithPassword(email: mail, password: password);
+        await _client.auth
+            .signInWithPassword(email: mail, password: password)
+            .timeout(const Duration(seconds: 15));
         return const AuthResult(ok: true);
       } on AuthException catch (error) {
         return AuthResult(ok: false, error: _arabic(error.message));
@@ -92,11 +94,13 @@ class AuthService {
     final displayName = name.trim();
     if (usesSupabase) {
       try {
-        final response = await _client.auth.signUp(
-          email: mail,
-          password: password,
-          data: <String, dynamic>{'name': displayName},
-        );
+        final response = await _client.auth
+            .signUp(
+              email: mail,
+              password: password,
+              data: <String, dynamic>{'name': displayName},
+            )
+            .timeout(const Duration(seconds: 15));
         if (response.session == null) {
           return AuthResult(
             ok: false,

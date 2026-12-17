@@ -38,6 +38,7 @@ class _LoginScreenState extends State<LoginScreen> {
     final result = await AuthService.instance.login(_email.text, _password.text);
     if (!mounted) return;
     if (result.ok) {
+      if (mounted) setState(() => _loading = false);
       widget.onLoggedIn();
       return;
     }

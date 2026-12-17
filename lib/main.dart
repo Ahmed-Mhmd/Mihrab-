@@ -47,6 +47,7 @@ class _MihrabAppState extends State<MihrabApp> {
         builder: (context, code, _) {
           final direction = code == 'en' ? TextDirection.ltr : TextDirection.rtl;
           return MaterialApp(
+            key: ValueKey<bool>(_loggedIn),
             title: 'Mihrab',
             builder: (context, child) =>
                 Directionality(textDirection: direction, child: child!),
