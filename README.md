@@ -18,7 +18,7 @@ Prayer times, adhkar and tasbih — a Flutter app.
 
 - Flutter / Dart — `material_ui`
 - State management: Cubit (`flutter_bloc`)
-- Local storage: Hive (+ `SharedPreferences` via Hive service)
+- Local storage: Hive 
 - Auth: Supabase (`supabase_flutter`)
 - Prayer-times API: AlAdhan via `http`
 - Location: `geolocator` + `geocoding`
